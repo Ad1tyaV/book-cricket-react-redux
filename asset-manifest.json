@@ -1,8 +1,8 @@
 {
   "files": {
     "main.css": "/book-cricket-react-redux/static/css/main.6dea0f05.chunk.css",
-    "main.js": "/book-cricket-react-redux/static/js/main.be554fff.chunk.js",
-    "main.js.map": "/book-cricket-react-redux/static/js/main.be554fff.chunk.js.map",
+    "main.js": "/book-cricket-react-redux/static/js/main.d16f31d8.chunk.js",
+    "main.js.map": "/book-cricket-react-redux/static/js/main.d16f31d8.chunk.js.map",
     "runtime-main.js": "/book-cricket-react-redux/static/js/runtime-main.33be0a44.js",
     "runtime-main.js.map": "/book-cricket-react-redux/static/js/runtime-main.33be0a44.js.map",
     "static/js/2.45f3e401.chunk.js": "/book-cricket-react-redux/static/js/2.45f3e401.chunk.js",
@@ -17,6 +17,6 @@
     "static/js/runtime-main.33be0a44.js",
     "static/js/2.45f3e401.chunk.js",
     "static/css/main.6dea0f05.chunk.css",
-    "static/js/main.be554fff.chunk.js"
+    "static/js/main.d16f31d8.chunk.js"
   ]
 }
